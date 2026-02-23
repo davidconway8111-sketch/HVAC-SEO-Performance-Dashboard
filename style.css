@@ -1,0 +1,120 @@
+/* Base */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f7f8fa;
+    color: #222;
+}
+
+/* Header */
+.header {
+    background: #007bff;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+
+/* Container */
+.container {
+    padding: 1rem;
+    max-width: 980px;
+    margin: auto;
+}
+
+/* Cards */
+.summary-section {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.card {
+    background: white;
+    padding: 1rem;
+    border-radius: 6px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+    flex: 1 1 280px;
+    text-align: center;
+}
+
+/* Progress Ring */
+.progress-ring .bg {
+    stroke: #eee;
+    stroke-width: 12;
+    fill: none;
+}
+
+.progress-ring .progress {
+    stroke: #28a745;
+    stroke-width: 12;
+    fill: none;
+    stroke-dasharray: 327;
+    stroke-dashoffset: 327;
+    transform: rotate(-90deg);
+    transform-origin: 50% 50%;
+}
+
+#scorePct {
+    position: relative;
+    top: -100px;
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+/* Keyword List */
+.keyword-list {
+    list-style: none;
+    padding: 0;
+}
+
+.keyword-list li {
+    background: white;
+    padding: 0.6rem;
+    margin-bottom: 0.4rem;
+    border-radius: 4px;
+}
+
+/* Chart */
+.chart-section {
+    margin-top: 2rem;
+}
+
+canvas {
+    max-width: 100%;
+}
+
+/* CTA */
+.cta-section {
+    text-align: center;
+    margin: 2rem 0;
+}
+
+.cta-btn {
+    background: #007bff;
+    color: white;
+    padding: 0.8rem 1.2rem;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: background 0.3s;
+}
+
+.cta-btn:hover {
+    background: #0056b3;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 1rem;
+    background: #eee;
+}
+
+.footer a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}

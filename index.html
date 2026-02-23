@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>HVAC SEO Performance Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>HVAC SEO Performance Dashboard</h1>
+        <p>Track rankings, local visibility & search performance</p>
+    </header>
+
+    <main class="container">
+
+        <!-- Summary Cards -->
+        <section class="summary-section">
+            <div class="card seo-score">
+                <h2>SEO Score</h2>
+                <div id="seoScoreCircle" class="progress-ring">
+                    <svg width="120" height="120">
+                        <circle class="bg" cx="60" cy="60" r="52"></circle>
+                        <circle class="progress" cx="60" cy="60" r="52"></circle>
+                    </svg>
+                    <span id="scorePct">0%</span>
+                </div>
+                <p id="scoreText">Analyzing...</p>
+            </div>
+            <div class="card local-rank">
+                <h2>Local Rank</h2>
+                <p id="localRankText">—</p>
+                <p class="hint">Simulated Google Maps ranking</p>
+            </div>
+        </section>
+
+        <!-- Keyword Tracker -->
+        <section class="keywords-section">
+            <h3>Top HVAC Keywords</h3>
+            <ul id="keywordList" class="keyword-list"></ul>
+        </section>
+
+        <!-- Trends Chart -->
+        <section class="chart-section">
+            <h3>Search Trend (Last 30 Days)</h3>
+            <canvas id="trendChart"></canvas>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="cta-section">
+            <h3>Need Help With HVAC SEO?</h3>
+            <a id="contactLink" href="mailto:contact@hvacrankers.com?subject=SEO%20Assistance" class="cta-btn">
+                Contact HVACRankers
+            </a>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        Inspired by <a href="https://hvacrankers.com/" target="_blank">HVACRankers.com</a> — Local HVAC SEO Experts
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</body>
+
+</html>
